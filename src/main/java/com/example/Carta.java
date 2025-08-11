@@ -1,7 +1,7 @@
 package com.example;
 
 public class Carta {
-    private int numero;
+    private int numero; //1 -13
     private Naipe naipe;
 
     public Carta(int numero, Naipe naipe) {
